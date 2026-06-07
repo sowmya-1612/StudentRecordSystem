@@ -1,0 +1,13 @@
+# IntelliJ files
+.idea/
+*.iml
+
+# Compiled output
+out/
+*.class
+
+# DATABASE CREDENTIALS — NEVER commit this
+src/db.properties
+
+# OS files
+.DS_Store
